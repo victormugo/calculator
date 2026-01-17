@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#428bca"
+    android:keepScreenOn="true"
+    tools:context=".LoginView" >
+
+    <TextView
+        android:id="@+id/tituloCargando"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_above="@+id/iconoTallasMundiales"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:gravity="center_vertical|center_horizontal"
+        android:text="@string/tituloCargando"
+        android:textColor="#fff"
+        android:textSize="35sp" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="55dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp" />
+
+    <TextView
+        android:id="@+id/tituloVictor"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_above="@+id/progressBar"
+        android:layout_alignLeft="@+id/tituloCargando"
+        android:layout_alignParentRight="true"
+        android:gravity="center_vertical|center_horizontal"
+        android:text="@string/victormugo"
+        android:textColor="#fff"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/iconoTallasMundiales"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_above="@+id/tituloVictor"
+        android:layout_alignParentLeft="true"
+        android:paddingTop="10dp"
+        android:src="@drawable/calculator" />
+
+</RelativeLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/calculator/app/src/main/res/layout/cargando.xml -->
